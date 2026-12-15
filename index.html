@@ -333,26 +333,42 @@
     .marca .quem strong{font-size:16.5px}
     .cta{padding:0 13px}
   }
-  /* Abertura no mobile: foto cheia e o título atravessando ela em três linhas */
+  /* Abertura no mobile: composição editorial em três linhas —
+     "Conectando" / "pessoas" recuada, com só a ponta do "s" final
+     atrás dela / "ao lar dos sonhos" inteira na frente, atravessando
+     as pernas dela. Calibrado em 390px e 360px: as bordas direitas
+     das duas primeiras linhas quase se alinham encostando nela e a
+     terceira varre a largura toda, sem nada apertado ou truncado. */
   @media (max-width:760px){
     .cap-abertura{display:block;background:var(--vinho-ink)}
     .cap-abertura .foto{position:absolute;inset:0;height:auto}
     .cap-abertura .foto::after{display:none}
-    /* ela um pouco mais à direita: "Conectando" inteiro, encostando nela */
-    .cap-abertura .foto img,.cap-abertura .recorte img{object-position:37% center}
+    /* ela à direita, inteira e grande; o título vive à esquerda e
+       só encosta nela no "s" de "pessoas" */
+    .cap-abertura .foto img,.cap-abertura .recorte img{object-position:35% center}
     .cap-abertura .veu{display:block;background:
-      linear-gradient(90deg,rgba(43,8,18,.20) 0%,rgba(43,8,18,0) 55%),
-      linear-gradient(to top,rgba(43,8,18,.84) 0%,rgba(43,8,18,.44) 38%,rgba(43,8,18,.06) 62%,rgba(43,8,18,0) 78%)}
+      linear-gradient(90deg,rgba(43,8,18,.18) 0%,rgba(43,8,18,0) 52%),
+      linear-gradient(to top,rgba(43,8,18,.88) 0%,rgba(43,8,18,.52) 30%,rgba(43,8,18,.14) 54%,rgba(43,8,18,0) 72%)}
     .cap-abertura .cap-texto{position:absolute;left:0;right:0;bottom:0;flex:none;
-      padding:0 22px calc(28px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+      padding:0 22px calc(26px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
     .cap-abertura .titulo-atras{top:0;height:100%}
+    /* kicker numa linha só, sem quebrar nem encostar nela */
+    .cap-abertura .kicker{font-size:10px;letter-spacing:.21em;white-space:nowrap}
+    .cap-abertura .kicker::after{display:none}
     .cap-abertura .cap-texto h1,.cap-abertura .cap-texto .h1-falso{
-      font-size:clamp(38px,10.8vw,48px);line-height:1.04;margin:10px 0 12px}
-    .cap-abertura .linha-frente{display:inline;margin-left:0}
-    /* "pessoas" recuada: o "s" final encosta nela e só a ponta some
-       atrás do braço; o "ao" seguinte segue na frente, sobre ela */
-    .cap-abertura .palavra-pessoas{display:inline-block;margin-left:26vw}
-    .cap-abertura .cap-texto p{font-size:15px;line-height:1.58;max-width:350px}
+      font-size:clamp(41px,12.6vw,54px);line-height:1.07;letter-spacing:0;margin:12px 0 14px}
+    /* "pessoas" recuada: a borda direita passa ~6px da perna dela,
+       então só a ponta do "s" final some atrás — o resto lê inteiro.
+       O recuo acompanha a altura da tela porque é ela que manda no
+       enquadramento da foto (cover): assim o efeito se mantém igual
+       em 390×844, 360×800 e 360×740 */
+    .cap-abertura .palavra-pessoas{display:inline-block;
+      margin-left:calc(13.3vh + 1.4vw - 16px);
+      margin-left:calc(13.3svh + 1.4vw - 16px)}
+    /* "ao lar dos sonhos" em linha própria, inteira na frente dela */
+    .cap-abertura .linha-frente{display:block;margin-left:0}
+    .cap-abertura .linha-frente br.quebra-mobile{display:none}
+    .cap-abertura .cap-texto p{font-size:14.5px;line-height:1.58;max-width:332px}
     .cap-abertura .cap-meta{margin-top:14px;flex-wrap:nowrap}
     .cap-abertura .cap-meta span{font-size:11px;padding:7px 11px;white-space:nowrap}
     .cap-abertura br.quebra-desktop{display:none}
