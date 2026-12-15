@@ -6,12 +6,13 @@
 <meta name="color-scheme" content="light" />
 <title>Julliana Cardoso — Corretora de Imóveis | Vila da Serra e região</title>
 <meta name="description" content="Julliana Cardoso, corretora de imóveis (CRECI-MG 68207). Alto padrão no Vila da Serra, Vale dos Cristais, Vale do Sereno e Buritis, com atendimento personalizado." />
-<link rel="icon" type="image/jpeg" href="imagens/favicon.jpg" />
+<link rel="icon" type="image/png" href="imagens/favicon-jc.png" />
+<link rel="apple-touch-icon" href="imagens/favicon-jc.png" />
 <meta property="og:type" content="website" />
 <meta property="og:title" content="Julliana Cardoso — Corretora de Imóveis" />
 <meta property="og:description" content="Conectando pessoas ao lar dos sonhos. Vila da Serra e região · CRECI-MG 68207" />
 <meta property="og:url" content="https://jullianacorretora.vercel.app/">
-<meta property="og:image" content="https://jullianacorretora.vercel.app/imagens/og.jpg" />
+<meta property="og:image" content="https://jullianacorretora.vercel.app/imagens/og-jc.jpg" />
 <meta property="og:image:width" content="1200" />
 <meta property="og:image:height" content="630" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -43,8 +44,8 @@
     display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;color:var(--marfim);
     transition:opacity .9s ease,visibility .9s}
   #splash.saiu{opacity:0;visibility:hidden;pointer-events:none}
-  #splash .mono{font-family:var(--serif);font-style:italic;font-weight:500;font-size:clamp(72px,16vw,110px);line-height:1;color:var(--ouro-claro)}
-  #splash .mono b{font-weight:500;color:var(--marfim)}
+  #splash .mono{line-height:0}
+  #splash .mono img{width:clamp(158px,40vw,205px);height:auto}
   #splash .nome{letter-spacing:.34em;text-transform:uppercase;font-size:12px;font-weight:700;text-indent:.34em}
   #splash .sub{font-family:var(--serif);font-style:italic;font-size:19px;color:var(--ouro-claro)}
   #splash .trilho{width:min(220px,56vw);height:1px;background:rgba(250,246,239,.22);margin-top:16px;overflow:hidden}
@@ -58,7 +59,7 @@
     background:rgba(250,246,239,.78);-webkit-backdrop-filter:blur(18px) saturate(1.5);backdrop-filter:blur(18px) saturate(1.5);
     border:1px solid rgba(255,255,255,.65);box-shadow:0 12px 36px rgba(43,8,18,.16)}
   .marca{display:flex;align-items:center;gap:11px;text-decoration:none;min-height:44px;min-width:0}
-  .marca img{width:42px;height:42px;border-radius:50%;object-fit:cover;box-shadow:0 0 0 2px var(--marfim),0 0 0 3.5px var(--ouro);flex:none}
+  .marca img{width:auto;height:45px;flex:none}
   .marca .quem{line-height:1.15;min-width:0}
   .marca .quem strong{font-family:var(--serif);font-weight:600;font-size:20px;letter-spacing:.01em;white-space:nowrap}
   .marca .quem span{display:block;font-size:10.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--tinta-2);white-space:nowrap}
@@ -268,8 +269,7 @@
 
   footer{background:var(--vinho-ink);color:rgba(250,246,239,.82);padding:56px clamp(20px,6vw,84px) calc(40px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
   .rodape-grade{max-width:1180px;margin:0 auto;display:flex;flex-wrap:wrap;gap:34px;justify-content:space-between;align-items:flex-start}
-  footer .mono-f{font-family:var(--serif);font-style:italic;font-size:44px;color:var(--ouro-claro);line-height:1}
-  footer .nome-f{font-family:var(--serif);font-size:24px;font-weight:600;color:var(--marfim);margin-top:8px}
+  footer .logo-f{width:min(302px,80vw);height:auto;margin-bottom:16px}
   footer p{font-size:13.5px;line-height:1.7;font-weight:500}
   footer a{color:var(--ouro-claro);font-weight:700;text-decoration:none;display:inline-flex;align-items:center;min-height:44px}
   footer a:hover{text-decoration:underline}
@@ -286,6 +286,8 @@
   @media (max-width:760px){
     .marca .quem span{display:none}
     .marca .quem strong{font-size:18px}
+    .marca img{height:40px}
+    .marca{gap:9px}
     .cta{padding:0 16px;font-size:13.5px}
     .cta .longo{display:none}
     .cta .curto{display:inline}
@@ -382,7 +384,7 @@
 <body class="travado">
 
 <div id="splash" aria-hidden="true">
-  <div class="mono"><b>J</b>C</div>
+  <div class="mono"><img src="imagens/logo-jc.webp" alt="" width="409" height="326" fetchpriority="high" /></div>
   <div class="nome">Julliana Cardoso</div>
   <div class="sub">conectando pessoas ao lar dos sonhos</div>
   <div class="trilho"><div class="barra" id="splash-barra"></div></div>
@@ -392,7 +394,7 @@
 <header>
   <div class="header-pill">
     <a class="marca" href="#filme" aria-label="Julliana Cardoso — início">
-      <img src="imagens/perfil.webp" alt="Julliana Cardoso" width="42" height="42" fetchpriority="high" />
+      <img src="imagens/logo-jc.webp" alt="" width="409" height="326" fetchpriority="high" />
       <span class="quem"><strong>Julliana Cardoso</strong><span>CRECI-MG 68207 · Vila da Serra</span></span>
     </a>
     <nav aria-label="Seções">
@@ -736,9 +738,8 @@
 <footer>
   <div class="rodape-grade">
     <div>
-      <div class="mono-f">JC</div>
-      <div class="nome-f">Julliana Cardoso</div>
-      <p>Corretora de imóveis · CRECI-MG 68207<br />Vila da Serra e região</p>
+      <img class="logo-f" src="imagens/logo-julliana-claro.webp" alt="Julliana Cardoso — Corretora de imóveis" width="660" height="458" loading="lazy" />
+      <p>CRECI-MG 68207 · Vila da Serra e região</p>
     </div>
     <div>
       <p><strong style="color:var(--marfim)">Regiões de atuação</strong><br />Vila da Serra · Vale dos Cristais<br />Vale do Sereno · Buritis</p>
@@ -764,7 +765,7 @@
   var pct = document.getElementById("splash-pct");
   var fontes = [
     "imagens/cap-abertura.webp","imagens/cap-abertura-recorte-v2.webp","imagens/cap-curadoria.webp","imagens/cap-vila-da-serra.webp","imagens/cap-triplex.webp",
-    "imagens/cap-cobertura.webp","imagens/cap-sereno.webp","imagens/cap-janela.webp","imagens/perfil.webp"
+    "imagens/cap-cobertura.webp","imagens/cap-sereno.webp","imagens/cap-janela.webp","imagens/logo-jc.webp"
   ];
   var carregadas = 0, inicio = Date.now(), saiu = false;
   function sairSplash(){
